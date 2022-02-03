@@ -29,14 +29,14 @@ In this tab you can set basic station details:
 > NOTE: station name and short names (if not empty) must be UNIQUE. No duplicates are allowed.
 
 ### SVG Station Plan
-You can also **`Add`** an SVG for as Station SVG Plan.
+You can **`Add`** an SVG as Station SVG Plan.
 You can also **`Save`** SVG back to file.
 To change SVG first click **`Remove Image`** to remove previous image if set.
 Finally you can export station layout in XML format with **`Save XML to file`**
 
 ## Gates Tab
 
-Gate represents entrances (and exits) of the station, they are the start or end points of railway segments.
+Gates represents entrances (and exits) of the station, they are the start or end points of railway segments.
 They are named by single upper case latin letter (A-Z).
 For simplicity each station is considered to have 2 sides: West (left) and East (right).
 Each gate is on West or East side.
@@ -56,15 +56,16 @@ Add, remove, edit or reorder station tracks.
 | Length      | Total length of model station track in centimeters.<br>Train stopping at this track should not exceed total length.                                                             |
 | Passenger   | Check if this track has Passenger traffic.<br>You can set a smaller length for passenger trains.                                                                                |
 | Freight     | Check if this track has Freight traffic.<br>You can set a smaller length for freight trains.                                                                                    |
-| Max Axes    | Maximum axes count for stopping trains.<br>This field is currently unused. Prefer setting length in centemeters.                                                                |
+| Max Axes    | Maximum axes count for stopping trains.<br>This field is currently unused. Prefer setting length in centimeters.                                                                |
 
 ## Track Connections Tab
 
-| Track      | Track to connect                                         |
+| Value      | Description                                              |
 |------------|----------------------------------------------------------|
+| Track      | Station track to connect.                                |
 | Side       | Track side to connect, usually is the same as Gate Side. |
 | Gate       | Gate to which connect this track.                        |
-| Gate Track | Gate track to which connect this track.                  |
+| Gate Track | Gate track to which connect this station track.          |
 
 ## Gate Connections Tab
 
